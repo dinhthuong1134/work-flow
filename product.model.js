@@ -1,1 +1,1 @@
-console.log("this is model product");
+console.log("this update model product");
